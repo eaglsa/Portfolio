@@ -1,0 +1,119 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 40em;
+  padding: 2em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logos {
+  height: 5em;
+  padding: 2em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logos:hover {
+  filter: drop-shadow(0 0 1em #00df79);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #00df79);
+}
+.logos {
+  height: 5em;
+  padding: 2em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.intro {
+  padding: 0em;
+  color:#00df79;
+  
+  
+}
+
+.experience {
+  padding: 5em;
+  color:#00df79
+}
+.contact {
+  padding: 0em;
+  color:#00df79
+}
+.read-the-docs {
+  color: #888;
+}
+.body{
+  font-size: larger;
+}
+
+.logo {
+  display:flex;
+
+
+}
+
+.intro{
+  display: flex;
+  flex-direction:column;
+  gap:1.5rem ;
+  position: absolute;
+  top: 250px;
+  right:50px;
+  gap: 10px;
+  
+  
+  
+
+}
+.intro h1{
+  font-size: 5em;
+  padding: .2em;
+  margin: 0;
+}
+
+.intro h2{
+  font-size: 2.5em;
+  padding:.2em ;
+  will-change: filter;
+  color: #ffffff;
+  margin:0;
+}
+
+.intro h2:hover{
+  filter: drop-shadow(0 0 .4em #00df79);
+}
+.intro p{
+  font-size: 1em;
+  margin:0;
+}
+
+.contact p{
+  font-size: 1.5em;
+  padding:5;
+
+}
